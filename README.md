@@ -27,7 +27,7 @@
 
 ## About Me
 
-I'm **Kenneth Salmon**, founder of **Majestic Creations**. My work brings together graphic design, software development, artificial intelligence, game-development technology, and creative experimentation.
+I'm the founder of **Majestic Creations**. My work brings together graphic design, software development, artificial intelligence, game-development technology, and creative experimentation.
 
 I enjoy building tools that help people create, explore, learn, and turn ambitious ideas into working experiences.
 
